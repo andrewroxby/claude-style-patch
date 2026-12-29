@@ -36,7 +36,7 @@ or into any system prompt.
 Compliance is good but not total, and it degrades especially on long threads. Fable seems to be better at flawlessly following the spec than Opus, again, especially on longer threads. The guide tells Claude to re-check the rules when the material turns dense,
 which helps and does not fully solve it. Telling Claude directly to 'hew closely to the response style instructions' does, however, seem to work particularly well; eg before creating long prompts to other agents or generating new prose. 
 
-The file is roughly 1,500 words. I've found the context deeply worth it in sessions across both Claude Code and Claude.ai. 
+The file is roughly 1,900 words. I've found the context deeply worth it in sessions across both Claude Code and Claude.ai. 
 
 ## License
 
