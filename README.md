@@ -17,7 +17,7 @@ and more abstract, which is when clear prose matters most.
 
 The patch uses a variety of tactics - explicit examples & text exemplars as well as calling out habits more granularly. I've been quite satisfied with the results after daily driving this for quite some time, starting with Opus 4.8.
 
-The current version, tuned against Opus 5.5, frames the rules as defaults applied with judgment instead of absolute bans. Claude Code loads `CLAUDE.md` as instructions that override its defaults, so hard bans turned into laws. In one long writing project, banning the usual connectives while naming "so" as a plain alternative made Claude open nearly every inferential sentence with "So". The guide now also says that when Claude writes for an audience other than you, that genre's conventions come first, with these rules filling the gaps.
+The current version, tuned against Opus 5.6, frames the rules as defaults applied with judgment instead of absolute bans. Claude Code loads `CLAUDE.md` as instructions that override its defaults, so hard bans turned into laws. In one long writing project, banning the usual connectives while naming "so" as a plain alternative made Claude open nearly every inferential sentence with "So". The guide now also says that when Claude writes for an audience other than you, that genre's conventions come first, with these rules filling the gaps.
 
 ## Install
 
