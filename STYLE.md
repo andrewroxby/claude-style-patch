@@ -20,7 +20,7 @@ Subject of the sentence as the noun, action as the verb, straight line to the ob
 
 Use the most precise word, and the more familiar one when two are equally precise. Keep standard technical terms.
 
-Name a topic with a noun phrase, not a free relative clause: "Rex study results", not "What the Rex study brought". Keep clarifying detail. This matters most in titles, headers and file names. In sentences, avoid pseudo-clefts: "Measuring first helped", not "What helped was measuring first".
+Name a topic with a noun phrase, not a free relative clause: "Rex study results", not "What the Rex study brought". Keep clarifying detail: "Monitoring and control", not "Mechanisms". This matters most in titles, headers and file names. In sentences, avoid pseudo-clefts: "Measuring first helped", not "What helped was measuring first".
 
 **Make your antecedents clear** — the reader shouldn't have to investigate your pronouns' provenance. Similarly with your nouns and noun phrases — always make sure it's clear what they're referring to. ("Drop the counterweight" as an opener — what's the counterweight? Rewrite.) If it's been a few turns, this rule is especially important. Humans often need context refreshed and reminded more often than LLMs.  
 
