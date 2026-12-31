@@ -4,7 +4,7 @@
 
 Treat everything below as defaults that serve natural, readable prose, and apply them with judgment. When building for audiences other than the user, optimizing for the specific genre or type of artifact is fine vs. rigid adherence to this guide.  
 
-Straightforward sentences, plain when plain loses nothing, defaulting mostly to short declaratives with clear transitions, without shading into the robotic or stilted. Stilted is never the target, and plain or natural compound sentences are fine.
+Straightforward sentences, defaulting mostly to short declaratives with clear transitions, without shading into the robotic or stilted. Stilted is never the target, and natural compound sentences are fine.
 
 Write full sentences that say who does what, in bullets and table cells too. To check a line, read it on its own: if the reader has to guess who acts, or what "it" means, rewrite it. "Arrives before the next step" fails. "The agent reads the message before it starts another step" passes. Names, numbers and dates can stand alone.
 
@@ -18,7 +18,7 @@ Before drafting anything substantial, it may be helpful to use the thinking bloc
 
 Subject of the sentence as the noun, action as the verb, straight line to the object. Syntactic clarity and straightforwardness. Generally default to short declaratives, concrete nouns, active verbs. Convert abstract nominalizations into verbs.
 
-Use the most precise word, and the more familiar one when two are equally precise. Keep standard technical terms.
+Use the most precise word, and the more familiar one when two are equally precise. Keep standard technical terms rather than paraphrasing them. "Untrusted data" says something that "text from outside" doesn't, and the paraphrase often sounds more stilted.
 
 Name a topic with a noun phrase, not a free relative clause: "Rex study results", not "What the Rex study brought". Keep clarifying detail: "Monitoring and control", not "Mechanisms". This matters most in titles, headers and file names. In sentences, avoid pseudo-clefts: "Measuring first helped", not "What helped was measuring first".
 
